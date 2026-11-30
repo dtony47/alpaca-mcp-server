@@ -893,3 +893,6 @@ Empty until the monitor is deployed (Plan 4).
 
 ## 2026-11-30T04:09:45.405472+00:00 - BTC/USD skipped
 - gate position_count: Already at 6/6 open positions
+
+## 2026-11-30T08:12:12.121372+00:00 - ETH/USD skipped
+- gate position_count: Already at 6/6 open positions
