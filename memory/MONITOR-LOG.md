@@ -887,3 +887,6 @@ Empty until the monitor is deployed (Plan 4).
 
 ## 2026-11-30T02:11:42.187333+00:00 - SOL/USD skipped
 - gate position_count: Already at 6/6 open positions
+
+## 2026-11-30T03:11:20.599092+00:00 - DOGE/USD skipped
+- gate position_count: Already at 6/6 open positions
