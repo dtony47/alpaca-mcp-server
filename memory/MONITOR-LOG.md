@@ -890,3 +890,6 @@ Empty until the monitor is deployed (Plan 4).
 
 ## 2026-11-30T03:11:20.599092+00:00 - DOGE/USD skipped
 - gate position_count: Already at 6/6 open positions
+
+## 2026-11-30T04:09:45.405472+00:00 - BTC/USD skipped
+- gate position_count: Already at 6/6 open positions
