@@ -902,3 +902,6 @@ Empty until the monitor is deployed (Plan 4).
 
 ## 2026-12-01T04:11:56.351495+00:00 - UNI/USD skipped
 - gate position_count: Already at 6/6 open positions
+
+## 2026-12-01T05:10:36.173524+00:00 - AVAX/USD skipped
+- gate position_count: Already at 6/6 open positions
