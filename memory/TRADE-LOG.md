@@ -1913,3 +1913,12 @@ Bot scaffolding complete. Trading begins after Plan 1-3 ship and Phase 1 paper r
 - LINKUSD: 1916.770293584 @ $0 (+0.00%)
 - QQQ: 0.769 @ $652.996 (+0.28%)
 - SPY: 0.6865 @ $735.008 (-1.28%)
+
+## Day 214 - 2026-12-10 EOD
+**Phase:** paper | **Equity:** $72770.39 | **Cash:** $33488.98 | **Open positions:** 6 majors
+- AAPL: 19.864918553 @ $251.7 (+35.68%)
+- DOGEUSD: 357158.246478939 @ $0 (+0.00%)
+- IWM: 1.8148 @ $277.48 (-5.01%)
+- LINKUSD: 1916.770293584 @ $0 (+0.00%)
+- QQQ: 0.769 @ $652.996 (-3.39%)
+- SPY: 0.6865 @ $735.008 (-4.41%)
