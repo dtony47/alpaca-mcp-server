@@ -947,3 +947,6 @@ Empty until the monitor is deployed (Plan 4).
 
 ## 2026-12-09T17:08:02.641358+00:00 - SOL/USD skipped
 - gate position_count: Already at 6/6 open positions
+
+## 2026-12-10T04:10:42.514199+00:00 - LINK/USD skipped
+- gate position_count: Already at 6/6 open positions
