@@ -953,3 +953,9 @@ Empty until the monitor is deployed (Plan 4).
 
 ## 2026-12-10T07:10:30.149965+00:00 - UNI/USD skipped
 - gate position_count: Already at 6/6 open positions
+
+## 2026-12-12T15:07:24.890598+00:00 - BTC/USD skipped
+- gate position_count: Already at 6/6 open positions
+
+## 2026-12-12T15:07:24.890598+00:00 - LINK/USD skipped
+- gate position_count: Already at 6/6 open positions
