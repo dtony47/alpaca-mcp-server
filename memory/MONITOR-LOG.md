@@ -1025,3 +1025,6 @@ Empty until the monitor is deployed (Plan 4).
 
 ## 2026-12-28T05:08:18.908299+00:00 - AVAX/USD skipped
 - gate spread: 0.5905% >= 0.5000%
+
+## 2026-12-29T12:09:51.095516+00:00 - UNI/USD skipped
+- gate position_count: Already at 6/6 open positions
